@@ -2,7 +2,7 @@
   "name": "taxi-simulation",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://github.com/rlagusdn9524/Myeo_noo.git",
+  "homepage": "https://github.com/rlagusdn9524/Myeonoo.git",
   "dependencies": {
     "@deck.gl/core": "^8.9.30",
     "@deck.gl/geo-layers": "^8.9.30",
